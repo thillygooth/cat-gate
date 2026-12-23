@@ -1,3 +1,5 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/thillygooth)
+
 # cat-gate
 Automatically detects likely AI-generated images and replaces them with cats.
 
